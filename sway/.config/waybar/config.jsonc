@@ -13,7 +13,7 @@
     }
   },
   "sway/language": {
-    "format": "  {short}"
+    "format": "  {}"
   },
   "tray": {
     "spacing": 4
