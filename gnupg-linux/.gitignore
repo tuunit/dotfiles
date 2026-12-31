@@ -1,0 +1,5 @@
+*
+!.gitignore
+!.ignore-on-darwin
+!.gnupg/
+!.gnupg/gpg-agent.conf
